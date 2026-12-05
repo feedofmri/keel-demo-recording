@@ -27,5 +27,5 @@ Here a patch can pass every visible test and still be wrong. This is where Keel 
 You can also comment `/keel fix` on any issue or PR (write access required).
 
 ## Recording provenance
-This repository is a demonstration fixture copied from examples/keel-demo in feedofmri/keel. The repair engine lives in that original hackathon repository; this recording fixture is not presented as a new engine feature. Fixes are labelled for review, and automatic merging is disabled.
+This repository is a demonstration fixture copied from examples/keel-demo in feedofmri/keel. The repair engine lives in the main Keel repository; this recording fixture is not presented as a new engine feature. Fixes are labelled for review, and automatic merging is disabled.
 
